@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SuiBridge transaction failed on Ethereum: causes and fixes</title>
+<meta name="description" content="Why a SuiBridge deposit or release fails on Ethereum, how to read the receipt, and which retry clears it.">
+<link rel="canonical" href="https://cryptoworldnews.github.io/why-suibridge-transactions-fail-on-ethereum/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#12140e">
+<meta name="author" content="Merkle Street Newsroom"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Merkle Street">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Why SuiBridge transactions fail on Ethereum">
+<meta property="og:description" content="Why a SuiBridge deposit or release fails on Ethereum, how to read the receipt, and which retry clears it.">
+<meta property="og:url" content="https://cryptoworldnews.github.io/why-suibridge-transactions-fail-on-ethereum/">
+<meta property="og:image" content="https://cryptoworldnews.github.io/assets/covers/why-suibridge-transactions-fail-on-ethereum-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Why SuiBridge transactions fail on Ethereum"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why SuiBridge transactions fail on Ethereum">
+<meta name="twitter:description" content="Why a SuiBridge deposit or release fails on Ethereum, how to read the receipt, and which retry clears it.">
+<meta property="article:published_time" content="2026-12-06T11:37:37+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Azeret+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/sad24a5b2a2.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Merkle Street" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cryptoworldnews.github.io/#org",
+      "name": "Merkle Street",
+      "url": "https://cryptoworldnews.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldnews.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldnews.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptoworldnews.github.io/how-we-report/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptoworldnews.github.io/#website",
+      "name": "Merkle Street",
+      "url": "https://cryptoworldnews.github.io/",
+      "publisher": {
+        "@id": "https://cryptoworldnews.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Merkle Street reports crypto news on Bitcoin, Ethereum, layer 2s, DeFi, stablecoins, exchanges, regulation, security incidents and protocol upgrades."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptoworldnews.github.io/why-suibridge-transactions-fail-on-ethereum/#webpage",
+      "url": "https://cryptoworldnews.github.io/why-suibridge-transactions-fail-on-ethereum/",
+      "name": "SuiBridge transaction failed on Ethereum: causes and fixes",
+      "isPartOf": {
+        "@id": "https://cryptoworldnews.github.io/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptoworldnews.github.io/why-suibridge-transactions-fail-on-ethereum/#article",
+      "headline": "Why SuiBridge transactions fail on Ethereum",
+      "isAccessibleForFree": true,
+      "description": "Why a SuiBridge deposit or release fails on Ethereum, how to read the receipt, and which retry clears it.",
+      "datePublished": "2026-12-06T11:37:37+00:00",
+      "dateModified": "2026-12-06T11:37:37+00:00",
+      "url": "https://cryptoworldnews.github.io/why-suibridge-transactions-fail-on-ethereum/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptoworldnews.github.io/why-suibridge-transactions-fail-on-ethereum/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://cryptoworldnews.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptoworldnews.github.io/#org"
+      },
+      "wordCount": 798,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldnews.github.io/assets/covers/why-suibridge-transactions-fail-on-ethereum-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldnews.github.io/assets/covers/why-suibridge-transactions-fail-on-ethereum-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldnews.github.io/assets/covers/why-suibridge-transactions-fail-on-ethereum-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptoworldnews.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Why SuiBridge transactions fail on Ethereum",
+          "item": "https://cryptoworldnews.github.io/why-suibridge-transactions-fail-on-ethereum/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s36ff4ad" href="#main">Skip to main content</a>
+<header class="s46236ec">
+  <div class="sd4a94a9">
+    <a class="s9b74b7b" href="/">Merkle Street</a>
+    <p class="s2ba6025">Protocols, markets, policy, people</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s6de751b sbea87a8">
+  <header class="s30ccdf9">
+    <h1 class="s83b4733">Why SuiBridge transactions fail on Ethereum</h1>
+<p class="s51c83d6">Why a SuiBridge deposit or release fails on Ethereum, how to read the receipt, and which retry clears it.</p>    <p class="seb3c71e"><span>Merkle Street Newsroom</span><time datetime="2026-12-06T11:37:37+00:00">Dec 6, 2026 · 11:37 UTC</time><span class="s31cfcda">#3dabde</span><span>4 min read</span></p>
+  </header>
+  <figure class="sc57df8c">
+    <img fetchpriority="high" class="s36061de" src="/assets/covers/why-suibridge-transactions-fail-on-ethereum.jpg" alt="Why SuiBridge transactions fail on Ethereum" width="1200" height="630">
+  </figure>
+  <div class="s68ed938"><p>When a SuiBridge transaction fails on Ethereum, the error is not a single failure; it is a signal from one of three stages: the wallet submission, the deposit call to the bridge contract, or the claim transaction that releases funds back from Sui.</p>
+<p>The native bridge for Sui moves supported assets between Ethereum and Sui through a set of smart contracts. In the Ethereum direction you deposit assets into the bridge contract; in the Sui direction, bridge-node signatures power a claim transaction on Ethereum that releases the funds. A failure at any stage has a distinct cause, visible on the transaction receipt.</p>
+<h2>Read the receipt before you retry</h2>
+<p>The transaction hash and receipt tell you which stage failed. Open the hash on Etherscan and check the status: pending, success, or failed. A pending transaction may simply lack confirmation. A failed one shows the revert reason in the logs. A successful transaction with no <code>TokensDeposited</code> event means the approval succeeded but the deposit did not.</p>
+<p>That last case is common. A successful ERC-20 approval only authorizes the bridge contract to spend your tokens; it does not move them. The deposit itself is a separate call that emits <code>TokensDeposited</code>. If you see an approval but no deposit event, retry the deposit call rather than approving again.</p>
+<h2>Insufficient ETH for gas</h2>
+<p>Every Ethereum transaction—approval or deposit—requires ETH for gas. A deposit where you send your entire native ETH balance to the bridge leaves nothing to pay for the transaction. The wallet rejects it before submission, usually with a message about funds or gas.</p>
+<p>Keep ETH in the wallet for the transaction fee, roughly a few dollars at standard network conditions. If the deposit is already pending with low gas, the transaction may sit unconfirmed. Etherscan shows the gas price and whether the transaction is replaceable.</p>
+<h2>Reverted deposit call</h2>
+<p>A reverted deposit call means the bridge contract rejected the transaction itself. The decoded data on Etherscan shows why. Common causes are an insufficient ERC-20 allowance, an incorrect token contract address, or a recipient address the contract does not accept. The bridge contract validates the recipient on chain, so a malformed address fails immediately.</p>
+<p>Correct the input by checking the allowance against the bridge contract address, confirming the token is in the supported list, and verifying the recipient address matches the one you intend. Then retry the deposit. The retry on the <a href="https://suibridge.cc" rel="noopener">suibridge supported chains</a> is where the corrected input is actually submitted; the failed attempt cost only gas, not the tokens.</p>
+<h2>Failed release from Sui</h2>
+<p>The Sui-to-Ethereum direction uses a claim transaction carrying bridge-node signatures. A failed claim usually means the signed payload does not match the original Sui transfer. This happens when the payload is copied with an error or when the Sui transfer itself was not finalized.</p>
+<p>Etherscan shows the claim call and its decoded arguments. Compare the payload against the original Sui transfer details: amount, token, recipient. Fix the mismatch and retry the claim against the original Sui transfer. Do not submit a new transfer on Sui; that creates a second claim and a duplicate risk.</p>
+<p>If the claim reverts with a signature error, the bridge nodes may not have finalized the Sui side. Wait for the Sui transaction to reach finality—usually a few minutes—then retry the claim with the same payload.</p>
+<h2>When to contact support</h2>
+<p>Contact support only when the receipt shows a failed claim that you cannot repair: a payload that matches the Sui transfer exactly, a finalized Sui transaction, and repeated reverts on the claim contract. The bridge contract verifies signatures and destination; if those match and the transaction still fails, the issue sits beyond the inputs you control. Include the Sui transaction hash and the Ethereum receipt with the contact.</p>
+<h2>What to check after a failure</h2>
+<p>Before retrying anything, copy the original transaction hash and the receipt's event logs. The hash gives you the exact state of the failed attempt, and the event logs name the contract call that failed. Pasting those into Etherscan's decoded view shows the function and arguments, which is the data you compare against the corrected retry.</p>
+<p>That habit of capturing the hash first prevents a duplicate transfer—the most expensive mistake in a failed bridge flow.</p>
+<h3>How long does a successful SuiBridge deposit take?</h3>
+<p>An Ethereum deposit takes minutes once the transaction confirms. The bridge contract emits <code>TokensDeposited</code>, the Sui side observes it, and the deposit appears after Sui finalizes the block—usually a few minutes after the Ethereum confirmation.</p>
+<h3>Can I cancel a pending SuiBridge transaction?</h3>
+<p>You cannot cancel a pending transaction through the bridge contract. You can replace it on Ethereum by resubmitting with a higher gas price, which overwrites the pending nonce. If the transaction is stuck, the nonce replacement is the only way to clear it.</p></div>
+</article>
+<aside class="s6de751b s3902b05">
+  <h2 class="s7eddf27">Related stories</h2>
+  <ul class="s0b5af0e">
+    <li><a href="/difference-between-canonical-and-third-party-base-bridges-route-first/">Difference between canonical and third-party Base bridges: route first</a></li>
+    <li><a href="/mantle-bridge-fees-after-zk-upgrade-what-to-budget/">Mantle bridge fees after ZK upgrade: what to budget</a></li>
+    <li><a href="/paraswap-vs-matcha-for-erc-20-token-swaps-how-the-routes-differ/">ParaSwap vs Matcha for ERC-20 token swaps: how the routes differ</a></li>
+    <li><a href="/what-pending-dropped-and-failed-mean-on-etherscan/">What pending, dropped, and failed mean on Etherscan</a></li>
+  </ul>
+</aside>
+</main>
+
+<footer class="sb625620">
+  <div class="s388aca7">
+    <p class="s78192ca">Merkle Street</p>
+    <nav class="s4ecffcd" aria-label="Site">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/archive/">Archive</a></li>
+        <li><a href="/how-we-report/">How we report</a></li>
+      </ul>
+    </nav>
+    <p class="s9bc40df">News and analysis for information, not financial advice.</p>
+    <p class="sdd2c799">© 2026 Merkle Street</p>
+  </div>
+</footer>
+</body>
+</html>
