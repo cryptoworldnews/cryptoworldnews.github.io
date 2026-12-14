@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Check Which Tokens Are Locked in OmniBridge</title>
+<meta name="description" content="To check which tokens are locked in OmniBridge, find the source-chain mediator in a block explorer and match its balances to token contracts.">
+<link rel="canonical" href="https://cryptoworldnews.github.io/how-to-check-which-tokens-are-locked-in-omnibridge/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#12140e">
+<meta name="author" content="Merkle Street Newsroom"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Merkle Street">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to Check Which Tokens Are Locked in OmniBridge">
+<meta property="og:description" content="To check which tokens are locked in OmniBridge, find the source-chain mediator in a block explorer and match its balances to token contracts.">
+<meta property="og:url" content="https://cryptoworldnews.github.io/how-to-check-which-tokens-are-locked-in-omnibridge/">
+<meta property="og:image" content="https://cryptoworldnews.github.io/assets/covers/how-to-check-which-tokens-are-locked-in-omnibridge-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to Check Which Tokens Are Locked in OmniBridge"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Check Which Tokens Are Locked in OmniBridge">
+<meta name="twitter:description" content="To check which tokens are locked in OmniBridge, find the source-chain mediator in a block explorer and match its balances to token contracts.">
+<meta property="article:published_time" content="2026-12-14T20:15:44+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Azeret+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/sad24a5b2a2.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Merkle Street" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cryptoworldnews.github.io/#org",
+      "name": "Merkle Street",
+      "url": "https://cryptoworldnews.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldnews.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptoworldnews.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptoworldnews.github.io/how-we-report/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptoworldnews.github.io/#website",
+      "name": "Merkle Street",
+      "url": "https://cryptoworldnews.github.io/",
+      "publisher": {
+        "@id": "https://cryptoworldnews.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Merkle Street reports crypto news on Bitcoin, Ethereum, layer 2s, DeFi, stablecoins, exchanges, regulation, security incidents and protocol upgrades."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptoworldnews.github.io/how-to-check-which-tokens-are-locked-in-omnibridge/#webpage",
+      "url": "https://cryptoworldnews.github.io/how-to-check-which-tokens-are-locked-in-omnibridge/",
+      "name": "How to Check Which Tokens Are Locked in OmniBridge",
+      "isPartOf": {
+        "@id": "https://cryptoworldnews.github.io/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptoworldnews.github.io/how-to-check-which-tokens-are-locked-in-omnibridge/#article",
+      "headline": "How to Check Which Tokens Are Locked in OmniBridge",
+      "isAccessibleForFree": true,
+      "description": "To check which tokens are locked in OmniBridge, find the source-chain mediator in a block explorer and match its balances to token contracts.",
+      "datePublished": "2026-12-14T20:15:44+00:00",
+      "dateModified": "2026-12-14T20:15:44+00:00",
+      "url": "https://cryptoworldnews.github.io/how-to-check-which-tokens-are-locked-in-omnibridge/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptoworldnews.github.io/how-to-check-which-tokens-are-locked-in-omnibridge/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://cryptoworldnews.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptoworldnews.github.io/#org"
+      },
+      "wordCount": 566,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldnews.github.io/assets/covers/how-to-check-which-tokens-are-locked-in-omnibridge-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldnews.github.io/assets/covers/how-to-check-which-tokens-are-locked-in-omnibridge-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoworldnews.github.io/assets/covers/how-to-check-which-tokens-are-locked-in-omnibridge-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptoworldnews.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to Check Which Tokens Are Locked in OmniBridge",
+          "item": "https://cryptoworldnews.github.io/how-to-check-which-tokens-are-locked-in-omnibridge/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s36ff4ad" href="#main">Skip to main content</a>
+<header class="s46236ec">
+  <div class="sd4a94a9">
+    <a class="s9b74b7b" href="/">Merkle Street</a>
+    <p class="s2ba6025">Protocols, markets, policy, people</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s6de751b sbea87a8">
+  <header class="s30ccdf9">
+    <h1 class="s83b4733">How to Check Which Tokens Are Locked in OmniBridge</h1>
+<p class="s51c83d6">To check which tokens are locked in OmniBridge, find the source-chain mediator in a block explorer and match its balances to token contracts.</p>    <p class="seb3c71e"><span>Merkle Street Newsroom</span><time datetime="2026-12-14T20:15:44+00:00">Dec 14, 2026 · 20:15 UTC</time><span class="s31cfcda">#852ee1</span><span>3 min read</span></p>
+  </header>
+  <figure class="sc57df8c">
+    <img fetchpriority="high" class="s36061de" src="/assets/covers/how-to-check-which-tokens-are-locked-in-omnibridge.jpg" alt="How to Check Which Tokens Are Locked in OmniBridge" width="1200" height="630">
+  </figure>
+  <div class="s68ed938"><p>Start with the network where the original tokens were deposited: OmniBridge’s mediator on that source chain holds the tokens backing the transfer. Open that mediator proxy in the chain’s block explorer, inspect its token balances, and match each balance to a token contract before interpreting the quantity. The destination token is a bridged representation; it does not identify the source tokens held by the mediator.</p>
+<h2>Which OmniBridge mediator should you open?</h2>
+<p>Choose the mediator for the chain that received the original deposit. For an Ethereum deposit, the OmniBridge mediator proxy is 0x88ad09518695c6c3712AC10a214bE5109a655671. For a Gnosis Chain deposit, it is 0xf6A78083ca3e2a662D6dd1703c939c8aCE2e268d. Search the exact address in a block explorer for the matching chain.</p>
+<p>Consider two transfers of the same ERC-20 token, one deposited on Ethereum and one on Gnosis Chain. The deciding factor is where each original deposit occurred: the Ethereum transfer points to the Ethereum mediator, while the Gnosis Chain transfer points to the Gnosis Chain mediator. Opening the other chain’s mediator would give you a balance that does not answer your question.</p>
+<p>A common slip is to treat a token’s ticker as its identity. Tickers can be shared, and a bridged representation has a different contract from the original token. The same distinction matters when following a Gnosis Bridge transfer: identifying the chain and token contract keeps the original asset separate from its representation on the destination.</p>
+<p>When a transfer involves Gnosis Bridge, the mediator and source chain still determine which balance to inspect. The <a href="https://cryptoworldnews.github.io/what-happens-to-ethereum-tokens-locked-by-omnibridge-the-return-path/">Ethereum tokens locked by OmniBridge</a> are the source assets behind bridged representations, rather than the tokens shown in a destination wallet.</p>
+<h2>How do you read the mediator’s token balances?</h2>
+<p>Use the explorer’s token holdings or contract balance view to find the mediator’s ERC-20 balances. Native assets appear differently from ERC-20 tokens, so inspect the relevant view for the asset type. If the explorer does not list the token, query the token contract’s balance for the mediator address.</p>
+<p>Confirm the token contract address and its decimals before reading the displayed amount. Decimals determine how the contract’s stored quantity is rendered as a human-readable balance. A ticker or a number without the contract address and network is not enough to identify the asset.</p>
+<p>For a specific transfer, compare the mediator balance with the deposit or withdrawal transaction. A mediator’s token balance is not automatically a one-to-one inventory of user claims. During an Ethereum withdrawal, OmniBridge burns the bridged tokens before releasing the original tokens. The source mediator balance can therefore change at a different point from the destination wallet balance.</p>
+<p>Inflationary tokens need extra care. For tokens covered by OmniBridge’s fixed-balance treatment, accrued inflation is not returned with the principal on exit. The mediator’s displayed balance may not equal the amount a holder expects to receive if that expectation includes accrued inflation.</p>
+<p>Once you have matched the chain and token contract to the transfer, read the displayed quantity in the context of its transaction. That gives you a source-chain balance associated with the mediator, not a complete count of every holder’s claim at every point in the withdrawal process.</p>
+<h2>Related</h2>
+<h3>OmniBridge mediator address</h3>
+<p>Use the proxy address for the chain where the original deposit was made: Ethereum or Gnosis Chain.</p>
+<h3>How to check an ERC-20 balance in a block explorer</h3>
+<p>Open the token contract’s balance view and look up the mediator address. Confirm the contract address and decimals before interpreting the result.</p></div>
+</article>
+<aside class="s6de751b s3902b05">
+  <h2 class="s7eddf27">Related stories</h2>
+  <ul class="s0b5af0e">
+    <li><a href="/how-does-shiba-swap-staking-work-a-bury-walkthrough/">How Does Shiba Swap Staking Work? A Bury Walkthrough</a></li>
+    <li><a href="/cfx-transfers-pause-on-upbit-and-bithumb-as-conflux-plans-hard-fork/">CFX transfers pause on Upbit and Bithumb as Conflux plans hard fork</a></li>
+    <li><a href="/does-revoking-a-token-approval-remove-my-usdc/">Does Revoking a Token Approval Remove My USDC?</a></li>
+    <li><a href="/how-do-you-read-a-blackhole-swap-quote-before-signing/">How do you read a Blackhole swap quote before signing?</a></li>
+  </ul>
+</aside>
+</main>
+
+<footer class="sb625620">
+  <div class="s388aca7">
+    <p class="s78192ca">Merkle Street</p>
+    <nav class="s4ecffcd" aria-label="Site">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/archive/">Archive</a></li>
+        <li><a href="/how-we-report/">How we report</a></li>
+      </ul>
+    </nav>
+    <p class="s9bc40df">News and analysis for information, not financial advice.</p>
+    <p class="sdd2c799">© 2026 Merkle Street</p>
+  </div>
+</footer>
+</body>
+</html>
